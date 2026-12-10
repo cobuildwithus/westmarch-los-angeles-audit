@@ -1,0 +1,18 @@
+{
+  "id": "n_01jfk9a2m4b8c6d0e2f4g6h8j0",
+  "parent": "measurements",
+  "title": "Count pinned observations",
+  "tags": [
+    "example",
+    "count"
+  ],
+  "targets": [
+    "uri:sample:sequence"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "count.py"
+    ]
+  }
+}

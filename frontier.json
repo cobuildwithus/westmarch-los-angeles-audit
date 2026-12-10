@@ -1,0 +1,12 @@
+{
+  "slug": "los-angeles-audit",
+  "nodeId": "los-angeles-audit",
+  "title": "Los Angeles spending audit",
+  "shortLabel": "Los Angeles audit",
+  "question": "Where does Los Angeles's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-los-angeles-audit",
+  "benchmarkToolsSha": null
+}
