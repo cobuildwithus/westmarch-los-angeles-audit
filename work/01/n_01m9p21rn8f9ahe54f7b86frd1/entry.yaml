@@ -1,0 +1,33 @@
+{
+  "id": "n_01m9p21rn8f9ahe54f7b86frd1",
+  "parent": "los-angeles-audit",
+  "kind": "result",
+  "title": "Neighborhood council payments: duplicate-charge screen",
+  "shortLabel": "NC repeat-payment screen",
+  "tags": ["civic-audit", "neighborhood-councils", "duplicate-payments"],
+  "claimedState": "unobservable",
+  "targets": [
+    "uri:los-angeles-audit:neighborhood-council-expenditures"
+  ],
+  "scope": {
+    "unit": "ledger rows (NC expenditure payments)",
+    "checked": 41193,
+    "total": 41193,
+    "populationId": "controllerdata.lacity.org dk55-mbfm snapshot sha256 a37860e95a29cd6baa677ef62f9f73f5e7ba490523a442036e7f0b24c029424d",
+    "sensitivity": "same-day vs +/-3-day window; batch-invoice test with 2/3/4 other months and <=12/<=13 payments per year"
+  },
+  "artifactMeta": {
+    "primaryMediaType": "application/json",
+    "codePath": "run.py",
+    "handoff": {
+      "target": "uri:los-angeles-audit:neighborhood-council-expenditures/rampart-village-neighborhood-council",
+      "cheapestTest": "From groups_same_day.csv take the Rampart Village Neighborhood Council rows with batch_recurring=False and explained_by empty (13 groups, 9 paid by check, $11,180 excess). Request from the Department of Neighborhood Empowerment / City Clerk Funding Program the check numbers, invoice numbers and service periods for those row_ids (CA-PRR), and compare them within each group.",
+      "killCondition": "If every repeated row in a group has its own check number and its own invoice for different goods or a different service period, the repeats are separate purchases and the duplicate-payment lead is ruled out for that council; a shared check or invoice number with two ledger payments would instead support a double payment.",
+      "status": "ready"
+    }
+  },
+  "run": {
+    "image": "docker.io/library/python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+    "cmd": ["python3", "/work/run.py"]
+  }
+}

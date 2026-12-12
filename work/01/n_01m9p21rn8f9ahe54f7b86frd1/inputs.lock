@@ -1,0 +1,8 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://controllerdata.lacity.org/resource/dk55-mbfm.csv?$limit=200000&$order=row_id",
+    "sha256": "a37860e95a29cd6baa677ef62f9f73f5e7ba490523a442036e7f0b24c029424d",
+    "fetchReceiptId": "0d144eb797e3aee52d3e826b8eb1e459d9482ea9fe85eca2ca298ca3d0a0226a"
+  }
+]
